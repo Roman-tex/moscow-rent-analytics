@@ -1,0 +1,9 @@
+[project]
+name = "moscow-rent-analytics"
+version = "1.0.0"
+description = "Аренда квартир в Москве: индекс доступности и оценка рыночной ставки"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
